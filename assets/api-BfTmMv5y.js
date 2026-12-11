@@ -1,0 +1,1 @@
+import{_ as e,b as t,v as n,y as r}from"./index-kzxVf1xK.js";async function i(){return await e(n(`list_people`,{}))??[]}function a(e,t){return r(n(`set_user_roles`,{p_user:e,p_roles:t}))}function o(e,t){return r(n(`set_user_active`,{p_user:e,p_active:t}))}function s(){return e(t.rpc(`backup_export`))}export{a as i,i as n,o as r,s as t};
