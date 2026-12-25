@@ -1,0 +1,1 @@
+import{b as e,v as t,x as n,y as r}from"./index-COLrbRGX.js";async function i(){return await t(r(`list_people`,{}))??[]}function a(t,n){return e(r(`set_user_roles`,{p_user:t,p_roles:n}))}function o(t,n){return e(r(`set_user_active`,{p_user:t,p_active:n}))}function s(){return t(n.rpc(`backup_export`))}export{a as i,i as n,o as r,s as t};
