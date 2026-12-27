@@ -1,1 +1,0 @@
-import{t as e}from"./tanstack-hi8tIC9y.js";import{v as t,x as n}from"./index-C9R6NRgt.js";var r={all:[`division`],stats:[`division`,`stats`]};function i(){return t(n.rpc(`stats_division`,{p_ay:null,p_term:null}))}var a=()=>e({queryKey:r.stats,queryFn:i});export{a as n,r as t};
